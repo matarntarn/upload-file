@@ -1,0 +1,7 @@
+172.19.0.1 - - [24/Apr/2026:07:03:57 +0000] "GET / HTTP/1.1" 400 650 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+172.19.0.1 - - [24/Apr/2026:07:03:57 +0000] "GET /favicon.ico HTTP/1.1" 400 650 "http://localhost:6788/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+172.19.0.1 - - [24/Apr/2026:07:06:44 +0000] "GET / HTTP/1.1" 400 650 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+172.19.0.1 - - [24/Apr/2026:07:06:44 +0000] "GET /favicon.ico HTTP/1.1" 400 650 "http://localhost:6788/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+172.19.0.1 - - [24/Apr/2026:07:06:49 +0000] "GET / HTTP/1.1" 500 164957 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+172.19.0.1 - - [24/Apr/2026:07:11:59 +0000] "GET / HTTP/1.1" 200 70730 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+172.19.0.1 - - [24/Apr/2026:07:12:00 +0000] "GET /favicon.ico HTTP/1.1" 200 0 "https://localhost:6788/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
